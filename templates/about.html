@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About SURYADEV - Creative Developer, AI Automation, Cybersecurity, Edge AI, IoT">
+  <meta name="keywords" content="about, developer, AI, cybersecurity, IoT, web design">
+  <meta name="author" content="SURYADEV">
+
+  <!-- CHANGE TITLE HERE -->
+  <title>About | SURYADEV</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <!-- Page Transition -->
+  <div class="page-transition" aria-hidden="true">
+    <div class="page-transition-inner"></div>
+  </div>
+
+  <!-- ============================================
+       NAVIGATION
+       ============================================ -->
+  <nav class="nav glass-pill" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="/" class="nav-logo">SURYADEV</a>
+      <div class="nav-links">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/about" class="nav-link active">About</a>
+        <a href="/blog" class="nav-link">Blog</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <a href="/" class="nav-link">Home</a>
+    <a href="/about" class="nav-link">About</a>
+    <a href="/blog" class="nav-link">Blog</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </div>
+
+  <!-- ============================================
+       MAIN PAGE CONTENT
+       ============================================ -->
+  <main class="page-content">
+
+    <!-- ============================================
+         ABOUT HERO SECTION - Modern Layout
+         Edit your intro and portrait here
+         ============================================ -->
+    <section class="section about-hero" id="about-hero">
+      <!-- Background blobs -->
+      <div class="blob blob-1" aria-hidden="true"></div>
+      <div class="blob blob-2" aria-hidden="true"></div>
+
+      <!-- Background text -->
+      <div class="section-bg-text" aria-hidden="true" style="top: 15%; left: -10%;">
+        ABOUT / STORY / VISION
+      </div>
+
+      <!-- Modern About Layout -->
+      <div class="hero-layout">
+
+        <!-- Left Side - Text -->
+        <div class="hero-left">
+          <div class="hero-name-container">
+            <h1 class="section-title" style="text-align: left; margin-bottom: var(--space-md);">About Me</h1>
+          </div>
+
+          <div class="hero-content" style="text-align: left;">
+            <!-- CHANGE YOUR INTRO TEXT HERE -->
+            <p class="hero-bio" style="font-size: var(--font-size-lg); line-height: 1.8;">
+              I'm Suryadev, an Electronics and Computer Engineering student focused on
+              AI Automation, Cybersecurity, Edge AI + IoT, creative web design, business,
+              and building useful digital products.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Side - Portrait Card -->
+        <div class="hero-right">
+          <div class="hero-portrait-container">
+            <div class="hero-portrait-glow" aria-hidden="true"></div>
+            <div class="hero-portrait-card">
+              <!-- CHANGE PORTRAIT IMAGE HERE -->
+              <img
+                src="{{ url_for('static', filename='portrait.png') }}"
+                alt="SURYADEV portrait"
+                class="hero-portrait"
+              >
+              <div class="hero-portrait-badge">ECM</div>
+              <div class="hero-portrait-number" aria-hidden="true">02</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================
+         TIMELINE SECTION
+         Edit, add, or remove timeline items here
+         ============================================ -->
+    <section class="section" id="journey">
+      <h2 class="section-title">My Journey</h2>
+      <p class="section-subtitle">
+        The path that shaped my skills and perspective.
+      </p>
+
+      <div class="timeline">
+        <!-- TIMELINE ITEM 1 - Duplicate to add more -->
+        <div class="timeline-item" style="animation-delay: 0.1s;">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <!-- CHANGE YEAR HERE -->
+            <span class="timeline-year">2022</span>
+            <!-- CHANGE TITLE HERE -->
+            <h3 class="timeline-title">Started Engineering</h3>
+            <!-- CHANGE DESCRIPTION HERE -->
+            <p class="timeline-desc">
+              Began Electronics & Computer Engineering, diving into programming,
+              circuits, and foundational computer science concepts.
+            </p>
+          </div>
+        </div>
+
+        <!-- TIMELINE ITEM 2 -->
+        <div class="timeline-item" style="animation-delay: 0.2s;">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <span class="timeline-year">2022</span>
+            <h3 class="timeline-title">Python & Web Development</h3>
+            <p class="timeline-desc">
+              Discovered Python and web technologies. Built first projects and
+              started exploring automation and scripting.
+            </p>
+          </div>
+        </div>
+
+        <!-- TIMELINE ITEM 3 -->
+        <div class="timeline-item" style="animation-delay: 0.3s;">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <span class="timeline-year">2023</span>
+            <h3 class="timeline-title">Portfolio Building</h3>
+            <p class="timeline-desc">
+              Designed and developed creative portfolios. Experimented with
+              modern CSS, animations, and interactive experiences.
+            </p>
+          </div>
+        </div>
+
+        <!-- TIMELINE ITEM 4 -->
+        <div class="timeline-item" style="animation-delay: 0.4s;">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <span class="timeline-year">2023</span>
+            <h3 class="timeline-title">AI Automation Journey</h3>
+            <p class="timeline-desc">
+              Explored AI and automation tools. Built intelligent workflows
+              using OpenAI APIs, Python scripts, and cloud services.
+            </p>
+          </div>
+        </div>
+
+        <!-- TIMELINE ITEM 5 -->
+        <div class="timeline-item" style="animation-delay: 0.5s;">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <span class="timeline-year">2024</span>
+            <h3 class="timeline-title">Cybersecurity Focus</h3>
+            <p class="timeline-desc">
+              Deep dive into cybersecurity. Studied network security, ethical
+              hacking, and security monitoring systems.
+            </p>
+          </div>
+        </div>
+
+        <!-- TIMELINE ITEM 6 -->
+        <div class="timeline-item" style="animation-delay: 0.6s;">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <span class="timeline-year">2024</span>
+            <h3 class="timeline-title">IoT & Edge AI</h3>
+            <p class="timeline-desc">
+              Started Edge AI and IoT projects. Built smart home systems,
+              explored TensorFlow Lite, and embedded machine learning.
+            </p>
+          </div>
+        </div>
+
+        <!-- TIMELINE ITEM 7 -->
+        <div class="timeline-item" style="animation-delay: 0.7s;">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <span class="timeline-year">2025</span>
+            <h3 class="timeline-title">Business Mindset</h3>
+            <p class="timeline-desc">
+              Developed entrepreneurial thinking. Learned business fundamentals,
+              product development, and market strategies.
+            </p>
+          </div>
+        </div>
+
+        <!-- ADD MORE TIMELINE ITEMS HERE - Copy a timeline-item div above -->
+
+      </div>
+    </section>
+
+    <!-- ============================================
+         VALUES SECTION
+         Edit values here
+         ============================================ -->
+    <section class="section" id="values">
+      <h2 class="section-title">My Values</h2>
+      <p class="section-subtitle">
+        The principles that guide my work and growth.
+      </p>
+
+      <div class="values-grid">
+        <!-- VALUE CARD 1 - Duplicate to add more -->
+        <div class="value-card glass">
+          <div class="value-icon" aria-hidden="true">🎯</div>
+          <h3 class="value-title">Discipline</h3>
+          <p class="value-desc">
+            Consistent effort and focused dedication are the foundation
+            of every great achievement.
+          </p>
+        </div>
+
+        <!-- VALUE CARD 2 -->
+        <div class="value-card glass">
+          <div class="value-icon" aria-hidden="true">🔄</div>
+          <h3 class="value-title">Consistency</h3>
+          <p class="value-desc">
+            Small daily improvements compound into remarkable results
+            over time.
+          </p>
+        </div>
+
+        <!-- VALUE CARD 3 -->
+        <div class="value-card glass">
+          <div class="value-icon" aria-hidden="true">💡</div>
+          <h3 class="value-title">Creativity</h3>
+          <p class="value-desc">
+            Finding innovative solutions and approaching problems from
+            unique perspectives.
+          </p>
+        </div>
+
+        <!-- VALUE CARD 4 -->
+        <div class="value-card glass">
+          <div class="value-icon" aria-hidden="true">🧩</div>
+          <h3 class="value-title">Problem Solving</h3>
+          <p class="value-desc">
+            Breaking down complex challenges into manageable pieces
+            and finding elegant solutions.
+          </p>
+        </div>
+
+        <!-- VALUE CARD 5 -->
+        <div class="value-card glass">
+          <div class="value-icon" aria-hidden="true">🚀</div>
+          <h3 class="value-title">Building Useful Things</h3>
+          <p class="value-desc">
+            Creating products and solutions that solve real problems
+            and add genuine value.
+          </p>
+        </div>
+
+        <!-- ADD MORE VALUE CARDS HERE - Copy a value-card div above -->
+
+      </div>
+    </section>
+
+    <!-- ============================================
+         CONTACT SECTION
+         ============================================ -->
+    <section class="section contact-section" id="contact">
+      <h2 class="contact-title">Let's Connect</h2>
+
+      <div class="contact-card glass-strong">
+        <p class="section-subtitle">
+          Interested in collaborating? I'm always open to discussing
+          new projects and opportunities.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:hello@suryadev.com" class="contact-link" aria-label="Email">
+            <svg class="contact-link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+            hello@suryadev.com
+          </a>
+
+          <a href="https://github.com/suryadev" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="GitHub">
+            <svg class="contact-link-icon" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+            </svg>
+            GitHub
+          </a>
+
+          <a href="https://linkedin.com/in/suryadev" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="LinkedIn">
+            <svg class="contact-link-icon" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p class="footer-text">© 2026 SURYADEV. Crafted with passion.</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

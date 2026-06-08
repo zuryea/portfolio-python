@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SURYADEV Blog - Thoughts on Technology, AI, Cybersecurity, IoT, and Creative Development">
+  <meta name="keywords" content="blog, technology, AI, cybersecurity, IoT, web development">
+  <meta name="author" content="SURYADEV">
+
+  <!-- CHANGE TITLE HERE -->
+  <title>Blog | SURYADEV</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <!-- Page Transition -->
+  <div class="page-transition" aria-hidden="true">
+    <div class="page-transition-inner"></div>
+  </div>
+
+  <!-- ============================================
+       NAVIGATION
+       ============================================ -->
+  <nav class="nav glass-pill" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="/" class="nav-logo">SURYADEV</a>
+      <div class="nav-links">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/about" class="nav-link">About</a>
+        <a href="/blog" class="nav-link active">Blog</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="blog.html" class="nav-link">Blog</a>
+    <a href="index.html#contact" class="nav-link">Contact</a>
+  </div>
+
+  <!-- ============================================
+       MAIN PAGE CONTENT
+       ============================================ -->
+  <main class="page-content">
+
+    <!-- ============================================
+         BLOG HERO SECTION
+         ============================================ -->
+    <section class="section blog-hero" id="blog-hero">
+      <!-- Background blobs -->
+      <div class="blob blob-1" aria-hidden="true"></div>
+      <div class="blob blob-2" aria-hidden="true"></div>
+
+      <!-- Background text -->
+      <div class="section-bg-text" aria-hidden="true" style="top: 10%; left: -10%;">
+        BLOG / IDEAS / NOTES / LAB
+      </div>
+
+      <h1 class="section-title">Blog</h1>
+      <p class="blog-subtitle">
+        A space for my thoughts on technology, business, learning, AI,
+        cybersecurity, IoT, and creative experiments.
+      </p>
+    </section>
+
+    <!-- ============================================
+         BLOG CARDS GRID
+         Edit, add, or remove blog cards here
+         ============================================ -->
+    <section class="section" id="posts">
+      <div class="blog-grid">
+
+        <!-- BLOG CARD 1 - Duplicate to add more posts -->
+        <article class="blog-card glass">
+          <div class="blog-meta">
+            <!-- CHANGE CATEGORY HERE -->
+            <span class="blog-category">AI Automation</span>
+            <!-- CHANGE DATE HERE -->
+            <span class="blog-date">Jan 15, 2026</span>
+          </div>
+          <!-- CHANGE TITLE HERE -->
+          <h3 class="blog-title">Building Intelligent Workflows with AI Agents</h3>
+          <!-- CHANGE EXCERPT HERE -->
+          <p class="blog-excerpt">
+            Exploring how AI agents can automate complex tasks and create
+            seamless workflows that save hours of manual work. From concept
+            to implementation.
+          </p>
+          <!-- CHANGE LINK HERE -->
+          <a href="#" class="blog-read-more">
+            Read More
+            <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+        </article>
+
+        <!-- BLOG CARD 2 -->
+        <article class="blog-card glass">
+          <div class="blog-meta">
+            <span class="blog-category">Cybersecurity</span>
+            <span class="blog-date">Jan 8, 2026</span>
+          </div>
+          <h3 class="blog-title">Understanding Network Security Fundamentals</h3>
+          <p class="blog-excerpt">
+            A deep dive into the basics of network security, from common threats
+            to defensive strategies every developer should know.
+          </p>
+          <a href="#" class="blog-read-more">
+            Read More
+            <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+        </article>
+
+        <!-- BLOG CARD 3 -->
+        <article class="blog-card glass">
+          <div class="blog-meta">
+            <span class="blog-category">Edge AI + IoT</span>
+            <span class="blog-date">Dec 20, 2025</span>
+          </div>
+          <h3 class="blog-title">Running AI Models on Edge Devices</h3>
+          <p class="blog-excerpt">
+            How to deploy machine learning models on resource-constrained devices
+            like Raspberry Pi using TensorFlow Lite and optimization techniques.
+          </p>
+          <a href="#" class="blog-read-more">
+            Read More
+            <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+        </article>
+
+        <!-- BLOG CARD 4 -->
+        <article class="blog-card glass">
+          <div class="blog-meta">
+            <span class="blog-category">Web Design</span>
+            <span class="blog-date">Dec 12, 2025</span>
+          </div>
+          <h3 class="blog-title">Creating Immersive Web Experiences</h3>
+          <p class="blog-excerpt">
+            Techniques for building engaging, animated websites that capture
+            attention and create memorable user experiences.
+          </p>
+          <a href="#" class="blog-read-more">
+            Read More
+            <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+        </article>
+
+        <!-- BLOG CARD 5 -->
+        <article class="blog-card glass">
+          <div class="blog-meta">
+            <span class="blog-category">Business</span>
+            <span class="blog-date">Dec 5, 2025</span>
+          </div>
+          <h3 class="blog-title">Building Products That Matter</h3>
+          <p class="blog-excerpt">
+            Lessons learned from launching digital products and the mindset
+            shift needed to create something people actually want.
+          </p>
+          <a href="#" class="blog-read-more">
+            Read More
+            <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+        </article>
+
+        <!-- BLOG CARD 6 -->
+        <article class="blog-card glass">
+          <div class="blog-meta">
+            <span class="blog-category">Learning</span>
+            <span class="blog-date">Nov 28, 2025</span>
+          </div>
+          <h3 class="blog-title">My Learning Strategy for 2026</h3>
+          <p class="blog-excerpt">
+            How I plan my learning journey, balance multiple interests, and
+            stay consistent with skill development in a rapidly evolving field.
+          </p>
+          <a href="#" class="blog-read-more">
+            Read More
+            <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+        </article>
+
+        <!-- ADD MORE BLOG CARDS HERE - Copy a blog-card article above and modify -->
+
+      </div>
+    </section>
+
+    <!-- ============================================
+         CURRENT FOCUS PANEL
+         ============================================ -->
+    <section class="section" id="focus">
+      <div class="focus-panel glass-strong">
+        <h3 class="focus-title">Current Focus</h3>
+        <!-- CHANGE YOUR CURRENT FOCUS HERE -->
+        <p class="focus-text">
+          Python, AI Automation, Cybersecurity, Edge AI + IoT,
+          and futuristic web experiences.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================================
+         CONTACT SECTION
+         ============================================ -->
+    <section class="section contact-section" id="contact">
+      <h2 class="contact-title">Let's Connect</h2>
+
+      <div class="contact-card glass-strong">
+        <p class="section-subtitle">
+          Have questions or want to discuss a topic? Reach out!
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:hello@suryadev.com" class="contact-link" aria-label="Email">
+            <svg class="contact-link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+            hello@suryadev.com
+          </a>
+
+          <a href="https://github.com/suryadev" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="GitHub">
+            <svg class="contact-link-icon" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+            </svg>
+            GitHub
+          </a>
+
+          <a href="https://linkedin.com/in/suryadev" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="LinkedIn">
+            <svg class="contact-link-icon" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p class="footer-text">© 2026 SURYADEV. Crafted with passion.</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

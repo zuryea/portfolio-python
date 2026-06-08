@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Page not found - SURYADEV Portfolio">
+  <meta name="author" content="SURYADEV">
+
+  <title>404 | SURYADEV</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <!-- ============================================
+       404 ERROR PAGE
+       A premium, playful error experience
+       ============================================ -->
+  <main class="error-page page-content">
+
+    <!-- Background blobs -->
+    <div class="blob blob-1" aria-hidden="true"></div>
+    <div class="blob blob-2" aria-hidden="true"></div>
+    <div class="blob blob-3" aria-hidden="true"></div>
+
+    <!-- Floating broken UI cards -->
+    <div class="error-float-cards" aria-hidden="true">
+      <div class="error-float-card"></div>
+      <div class="error-float-card"></div>
+      <div class="error-float-card"></div>
+      <div class="error-float-card"></div>
+    </div>
+
+    <!-- Animated 404 number -->
+    <div class="error-number" aria-hidden="true">404</div>
+
+    <!-- Error messages -->
+    <h1 class="error-title">This page slipped into another dimension.</h1>
+
+    <p class="error-message">
+      The page you're looking for has vanished into the digital void.
+    </p>
+
+    <p class="error-subtext">
+      Even the best developers lose a route sometimes.
+    </p>
+
+    <!-- Return home button -->
+    <a href="/" class="btn btn-primary" aria-label="Return to homepage">
+      Return Home
+    </a>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
